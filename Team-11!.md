@@ -1,6 +1,6 @@
 Welcome to the Team11 wiki!
 
-![CodeBae Logo](https://imgur.com/a/iJLGqia)
+![CodeBae Logo](https://i.imgur.com/IvPQXGI.png)
 
 What do we need to include here?
 

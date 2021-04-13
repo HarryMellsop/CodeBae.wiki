@@ -14,7 +14,7 @@ A great and articulate project synopsis goes here
 
 | Team Member Name | Email Address | Photo | Skills | Personal Traits | Desired Growth | Weaknesses |
 | ---------------- | ------------- | ----- | ------ | --------------- | -------------- | ---------- |
-| Joshua Lara | ... | ... | ... | ... | ... | ... |
+| Joshua Lara | joshlara@stanford.edu | ... | ... | ... | ... | ... |
 | Alex Langshur | ... | ... | ... | ... | ... | ... |
 | Henry Mellsop | hmellsop@stanford.edu | ... | ... | ... | ... | ... | ... |
 | Ryan Ludwick | ... | ... | ... | ... | ... | ... |

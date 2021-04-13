@@ -6,17 +6,20 @@ What do we need to include here?
 - Team name
 - Logo
 
+## Project Synopsis
+
+A great and articulate project synopsis goes here
+
 ## Team Member Introductions
 
-| Team Member Name | Photo | Skills | Personal Traits | Desired Growth | Weaknesses |
-| ---------------- | ----- | ------ | --------------- | -------------- | ---------- |
+| Team Member Name | Email Address | Photo | Skills | Personal Traits | Desired Growth | Weaknesses |
+| ---------------- | ------------- | ----- | ------ | --------------- | -------------- | ---------- |
 | Joshua Lara | ... | ... | ... | ... | ... | ... |
 | Alex Langshur | ... | ... | ... | ... | ... | ... |
-| Henry Mellsop | ... | ... | ... | ... | ... | ... |
+| Henry Mellsop | hmellsop@stanford.edu | ... | ... | ... | ... | ... | ... |
 | Ryan Ludwick | ... | ... | ... | ... | ... | ... |
 | Thariq Ridha | ... | ... | ... | ... | ... | ... |
 
+## Communication
 
-- Team member photos, names
-- Synopsis of proposed project
-- Email addresses
+We will be communicating with each other over iMessage and Github requests/comments.  To get in touch with us, use the email addresses provided.

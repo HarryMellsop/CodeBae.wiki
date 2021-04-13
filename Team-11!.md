@@ -18,7 +18,7 @@ CodeBae is a browser extension that helps you write code and finish code at blaz
 | Joshua Lara | joshlara@stanford.edu | ![](https://user-images.githubusercontent.com/34728277/114479062-84d67d80-9bb4-11eb-9d46-207bbc9b8d33.jpg) | systems programming, some front-end programming, prototyping | Prefer to work ahead of time, likes descriptive code commenting | Integration of backend and frontend, more front-end dev experience, documentation | AI, math |
 | Alex Langshur | adl@stanford.edu | ![Alex Langshur Image](https://scontent-ort2-1.xx.fbcdn.net/v/t1.6435-9/79970117_1778418322302289_4987318897448321024_n.jpg?_nc_cat=108&ccb=1-3&_nc_sid=09cbfe&_nc_ohc=7M5T32eIZggAX9TkEnp&_nc_ht=scontent-ort2-1.xx&oh=96324da5139680d7613f6664bc609c97&oe=609C4AF0) | AI/deep learning, backend, finance, stats | Good long-term concentration/focus, experienced with collaborative design principles | Full stack integration, documentation standards, CI/CD | front-end, sometimes impatient |
 | Henry Mellsop | hmellsop@stanford.edu | ... | ... | ... | ... | ... | ... |
-| Ryan Ludwick | rludwick@stanford.edu | ![](https://gostanford.com/sports/mens-soccer/roster/ryan-ludwick/17131) | ... | ... | ... | ... |
+| Ryan Ludwick | rludwick@stanford.edu | ![](https://doz1futtg6626.cloudfront.net/images/2021/2/1/Ludwick.jpg?width=80) | ... | ... | ... | ... |
 | Thariq Ridha | ... | ... | ... | ... | ... | ... |
 
 ## Communication

@@ -14,7 +14,7 @@ CodeBae is a browser extension that helps you write code and finish code at blaz
 
 | Team Member Name | Email Address | Photo | Skills | Personal Traits | Desired Growth | Weaknesses |
 | ---------------- | ------------- | ----- | ------ | --------------- | -------------- | ---------- |
-| Joshua Lara | joshlara@stanford.edu | ... | systems programming, some front-end programming, prototyping | ... | ... | ... |
+| Joshua Lara | joshlara@stanford.edu | ... | systems programming, some front-end programming, prototyping | Prefer to work ahead of time, likes descriptive code commenting | Integration of backend and frontend, more front-end dev experience, documentation | AI, math |
 | Alex Langshur | ... | ... | ... | ... | ... | ... |
 | Henry Mellsop | hmellsop@stanford.edu | ... | ... | ... | ... | ... | ... |
 | Ryan Ludwick | ... | ... | ... | ... | ... | ... |

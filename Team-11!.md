@@ -8,7 +8,7 @@ What do we need to include here?
 
 ## Project Synopsis
 
-A great and articulate project synopsis goes here
+CodeBae is a browser extension that helps you write code and finish code at blazing fast speeds.
 
 ## Team Member Introductions
 

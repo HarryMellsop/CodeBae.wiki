@@ -8,13 +8,13 @@ What do we need to include here?
 
 ## Team Member Introductions
 
-| Team Member Name | Photo |
-| ---------------- | ----- |
-| Joshua Lara | ... |
-| Alex Langshur | ... |
-| Henry Mellsop | ... |
-| Ryan Ludwick | ... |
-| Thariq Ridha | ... |
+| Team Member Name | Photo | Skills | Personal Traits | Desired Growth | Weaknesses |
+| ---------------- | ----- | ------ | --------------- | -------------- | ---------- |
+| Joshua Lara | ... | ... | ... | ... | ... | ... |
+| Alex Langshur | ... | ... | ... | ... | ... | ... |
+| Henry Mellsop | ... | ... | ... | ... | ... | ... |
+| Ryan Ludwick | ... | ... | ... | ... | ... | ... |
+| Thariq Ridha | ... | ... | ... | ... | ... | ... |
 
 
 - Team member photos, names

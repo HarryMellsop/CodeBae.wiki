@@ -20,4 +20,5 @@ CodeBae is an IDE/browser extension that helps you write code and finish code at
 
 We will be communicating with each other over iMessage and Github requests/comments.  To get in touch with us, use the email addresses provided.
 
+## Work tracking spreadsheet
 https://docs.google.com/spreadsheets/d/1jdNeSno7Xc0z_mKq5H-wW1WgBiH1tvwBHzcoUfGzye4/edit#gid=0

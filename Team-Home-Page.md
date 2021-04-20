@@ -24,3 +24,10 @@ We will be communicating with each other over iMessage and Github requests/comme
 https://docs.google.com/spreadsheets/d/1jdNeSno7Xc0z_mKq5H-wW1WgBiH1tvwBHzcoUfGzye4/edit#gid=0
 
 ## Need finding
+Goal: The goal of the product is to speed up the process of coding by reducing typos and suggesting code completions. The machine learning model predicts likely completions and displays pop up suggestions while a user is typing. We want to learn common words and phrases so users don’t have to memorize syntax or other variable names.
+
+Users: People who wish to increase their coding speed and avoid mistakes. Potential users are very large and include anyone that codes, from students to software engineers at companies. Specifically includes people who use code editors like vscode.
+
+Similar products: This idea is not new with prominent services such as Kite and Tabnine. They scan the world’s code and train on open source code in order to offer suggestions while users type. They allow for an optional private code mode in which the model looks at code you write to learn on an individual level.
+
+Customizable need: Offer more customization to predict off of a user’s previously written code currently and in other repositories. Custom considerations include how many words in advance does the model predict and how many options does it give.

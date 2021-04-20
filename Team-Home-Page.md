@@ -22,3 +22,5 @@ We will be communicating with each other over iMessage and Github requests/comme
 
 ## Work tracking spreadsheet
 https://docs.google.com/spreadsheets/d/1jdNeSno7Xc0z_mKq5H-wW1WgBiH1tvwBHzcoUfGzye4/edit#gid=0
+
+## Need finding

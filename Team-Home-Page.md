@@ -30,4 +30,4 @@ Users: People who wish to increase their coding speed and avoid mistakes. Potent
 
 Similar products: This idea is not new with prominent services such as Kite and Tabnine. They scan the world’s code and train on open source code in order to offer suggestions while users type. They allow for an optional private code mode in which the model looks at code you write to learn on an individual level.
 
-Customizable need: Offer more customization to predict off of a user’s previously written code currently and in other repositories. Custom considerations include how many words in advance does the model predict and how many options does it give.
+Customizable need: Offer more customization to predict off of a user’s previously written code, including in other repositories. Custom considerations include how many words in advance does the model predict and how many options does it give.

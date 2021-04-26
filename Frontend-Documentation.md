@@ -6,7 +6,9 @@ Currently, whenever the user types in a Python file, the extension submits a POS
 
 ### Required Packages
 * TypeScript `npm install -g typescript`
-<br>These should not have to be installed explicitly as they are described in `package-lock.json`
+
+These should not have to be installed explicitly as they are described in `package-lock.json`
+
 * node-url
 * axios
 

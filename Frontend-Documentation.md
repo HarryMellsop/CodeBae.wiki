@@ -14,6 +14,7 @@ These should not have to be installed explicitly as they are described in `packa
 
 ### Build/Setup Instructions
 1. Clone repository and open in terminal
+* You may also need to follow this [guide](https://code.visualstudio.com/api/get-started/your-first-extension) to create a blank extension, then link the generated folder to the git repository. *
 2. Install required packages
 3. Open VSCode (Latest stable build, known to work on 1.55.2)
 4. Open `frontend` folder (File -> Open...)

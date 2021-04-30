@@ -35,7 +35,7 @@ deactivate
 Finally, we will initialize the Flask web server application by using Gunicorn, a portable WSGI (Web Server Gateway Interface). The Gunicorn launcher will automatically import configuration settings from the `conf/gunicorn.conf.py` file and spool up the Flask application in `main.py`. This can be done with the following command (inside tmux and within the virtual environment from above):
 
 ```bash
-gunicorn main:app -c conf/gunicorn.conf.py
+venv/bin/gunicorn main:app -c conf/gunicorn.conf.py
 ```
 
 ### Stop Server 

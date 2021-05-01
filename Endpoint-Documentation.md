@@ -10,10 +10,10 @@ This page contains documentation for the various backend endpoints and expected 
 
 **Error Response:** 
 
-```json
+```text
 {
-    "code": "<status-code [INT]>",
-    "description": "<error-description [STRING]>"
+    "code": <status-code [INT]>,
+    "description": <error-description [STRING]>
 }
 ```
 
@@ -36,17 +36,19 @@ This page contains documentation for the various backend endpoints and expected 
 
 ### `/predict`
 
-**Description:** The prediction endpoint is the central mechanism for fetching code predictions. The endpoint works by having the user submit the entire file with a `<cursor>` token denoting the current position of the cursor in the file. The server will then employ one among many different models to provide a single string-formatted prediction for the code auto-complete problem. 
+**Description:** The prediction endpoint is the central mechanism for fetching code predictions. The endpoint works by having the user submit the entire file with a `<cursor>` token denoting the current position of the cursor in the file -- this file string should be submitted in the request body as a form. The server will then employ one among many different models to provide a single string-formatted prediction for the code auto-complete problem. The endpoint uses a session identifier that is returned from the `/session` endpoint in order to quickly authenticate the request and allow the predict endpoint to provide user-specific predictions.
 
-**Headers:** `API-Key: <api-key [STRING]>`
+**Headers:** `Session-ID: <session-id [STRING]>`
 
-**Successful Response:** `pong`
+**Body:** `current_file=<file-string [STRING]` 
+
+**Successful Response:** `<prediction-token [STRING]>`
 
 **Error Response:** 
 
-```json
+```text
 {
-    "code": "<status-code [INT]>",
-    "description": "<error-description [STRING]>"
+    "code": <status-code [INT]>,
+    "description": <error-description [STRING]>
 }
 ```

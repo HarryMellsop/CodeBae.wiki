@@ -8,7 +8,7 @@ Welcome to the Team11 wiki!
 
 3. **Backend Documentation**: Instructions for setting up the backend environment and running the backend web application.
 
-4. **Endpoints Documentation**: Breakdown of the various backend endpoints, as well as formatting requirements for requests to the various endpoints. 
+4. **Endpoint Documentation**: Breakdown of the various backend endpoints, as well as formatting requirements for requests to the various endpoints. 
 
 5. **Credentials Documentation**: Credentials for connecting to team AWS account for deploying EC2 and DynamoDB changes.
 

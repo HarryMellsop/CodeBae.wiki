@@ -19,7 +19,7 @@ This page contains documentation for the various backend endpoints and expected 
 
 ### `/session`
 
-**Description:** This endpoint provides the frontend the ability to authenticate a new user session. The intended functionality is for the user to submit a user's API key as a header to this endpoint. If the API key is validated in DynamoDB and returns an existing user, the server will create a new user session and cache that user's data in memory for fast access in subsequent requests. This will allow future calls to the `/predict` endpoint to authenticate simply by using the session identifier, which removes the network overhead of having to communicate with the database on latency-sensitive calls to the `/predict` endpoint.
+**Description:** This endpoint provides the frontend the ability to authenticate a new user session. The intended functionality is for the user to submit a user's API key as a header to this endpoint. If the API key is validated in DynamoDB and returns an existing user, the server will create a new user session and cache that user's data in memory for fast access in subsequent requests. This will allow future calls to the `/predict` endpoint to authenticate simply by using the session identifier, which removes the network overhead of having to communicate with the database on latency-sensitive calls to the `/predict` endpoint. Note that the session ID that is returned by this endpoint will expire after an hour -- sessions that last longer than this in the frontend should start a new session.
 
 **Headers:** `API-Key: <api-key [STRING]>`
 

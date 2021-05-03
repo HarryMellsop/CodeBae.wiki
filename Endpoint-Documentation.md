@@ -40,7 +40,9 @@ This page contains documentation for the various backend endpoints and expected 
 
 **Headers:** `Session-ID: <session-id [STRING]>`
 
-**Body:** `current_file=<file-string [STRING]` 
+**Body:** `current_file=<file-string [STRING]>`
+
+Note that the file-string should contain the token <cursor> at the position of the current cursor in the file. 
 
 **Successful Response:** `<prediction-token [STRING]>`
 

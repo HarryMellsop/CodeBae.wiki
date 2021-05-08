@@ -65,12 +65,12 @@ Note that the file-string should contain the token <cursor> at the position of t
 
 ```text
 {
-    "workspace" : "<name of the current workspace>"
+    "workspace" : "<name of the current workspace>",
     "files" : {
         "file1 relative path (to workspace home)" : "file1 contents, as string",
         "file2 relative path (to workspace home)" : "file2 contents, as string",
         ...
-        "fileN relative path (to workspace home)" : "fileN contents, as string",
+        "fileN relative path (to workspace home)" : "fileN contents, as string"
     }
 }
 ```

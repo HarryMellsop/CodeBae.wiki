@@ -54,3 +54,22 @@ Note that the file-string should contain the token <cursor> at the position of t
     "description": <error-description [STRING]>
 }
 ```
+
+### `/mass-upload`
+
+**Description:** The mass_upload endpoint enables the frontend system to upload other Python files that are relevant to the user's project, but may not be being edited currently.  This ultimately provides data for the finetuning model phase that gives the model context around the wider project, and variables/code styles that the user may wish to replicate in the file they are current editing (addressed through /predict).
+
+**Headers:** `Session-ID: <session-id [STRING]>`
+
+**Body:** `current_file=<file-string [STRING]>`
+
+**Successful Response:** `Successfully uploaded files to the bucket.`
+
+**Error Response:** 
+
+```text
+{
+    "code": <status-code [INT]>,
+    "description": <error-description [STRING]>
+}
+```

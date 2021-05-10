@@ -44,6 +44,16 @@ This page contains documentation for the various backend endpoints and expected 
 
 Note that the file-string should contain the token <cursor> at the position of the current cursor in the file. 
 
+```text
+{
+    "predictions" : [
+        "<prediction one>",
+        ...
+        "<prediction n>"
+    ]
+}
+```
+
 **Successful Response:** `<prediction-token [STRING]>`
 
 **Error Response:** 

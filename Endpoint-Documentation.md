@@ -42,7 +42,9 @@ This page contains documentation for the various backend endpoints and expected 
 
 **Body:** `current_file=<file-string [STRING]>`
 
-Note that the file-string should contain the token <cursor> at the position of the current cursor in the file. 
+Note that the file-string should contain the token <cursor> at the position of the current cursor in the file.
+
+**Successful Response:** 
 
 ```text
 {
@@ -53,8 +55,6 @@ Note that the file-string should contain the token <cursor> at the position of t
     ]
 }
 ```
-
-**Successful Response:** `<prediction-token [STRING]>`
 
 **Error Response:** 
 

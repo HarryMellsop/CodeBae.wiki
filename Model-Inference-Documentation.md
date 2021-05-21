@@ -7,3 +7,5 @@ This model trains on the files imputed to it by creating a dictionary that maps 
 
 Combination model:
 This model combines the Trie and MLE models into one. It first trains on mass files to populate the Trie and MLE data structures. When utilized, this model will predict an autocompletion using the Trie model and whenever a space is entered, signaling a word is finished, it switches to the MLE model which will predict the next word. See details of these models above. 
+
+Transformer model:

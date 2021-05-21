@@ -1,6 +1,6 @@
 This page will be completed with additional documentation on the various model/prediction engines, and their behaviour.
-Trie model:
 
+Trie model:
 
 MLE model: 
 This model trains on the files imputed to it by creating a dictionary that maps each pair of word bigrams to their count. Next it extracts the previous word based on the current cursor. Finally, it predicts the most likely next word by using maximum likelihood estimation, calculated by (bigram count + 1) / (previous word count + vocab count). This model uses Laplace smoothing and returns the top 3 next words based on which had the highest probability. 

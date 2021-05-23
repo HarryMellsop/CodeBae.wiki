@@ -1,4 +1,4 @@
-Welcome to the Team11 wiki!
+Welcome to the CodeBae wiki!
 
 ## Table of Contents
 

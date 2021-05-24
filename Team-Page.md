@@ -1,4 +1,4 @@
-Welcome to the CodeBae Wiki
+Welcome to the CodeBae Team!
 
 ![CodeBae Logo](https://i.imgur.com/IvPQXGI.png)
 

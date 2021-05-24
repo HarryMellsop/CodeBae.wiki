@@ -12,5 +12,5 @@ Welcome to the CodeBae wiki!
 
 5. **Credentials Documentation**: Credentials for connecting to team AWS account for deploying EC2 and DynamoDB changes.
 
-6. **Model Documentation**: Summarization of the various modeling approaches, as well as pros and cons for each.
+6. **Model Documentation**: Summarization of the various modeling approaches, pros and cons, and future modeling intentions.
 

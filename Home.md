@@ -16,3 +16,7 @@ Welcome to the CodeBae wiki!
 
 6. **Model Documentation**: Summarization of the various modeling approaches, pros and cons, and future modeling intentions.
 
+7. **Transformer Development Documentation**: Instructions for setting up and running the transformer model development environment.
+
+8. **Backend Architecture Documentation**: Breakdown of the various services and design patterns used by the backend to power code autocomplete.
+

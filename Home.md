@@ -1,5 +1,7 @@
 Welcome to the CodeBae wiki!
 
+![CodeBae Logo](https://i.imgur.com/IvPQXGI.png)
+
 ## Table of Contents
 
 1. **Team Page**: Organizational details for the team and short bios on all team members. 

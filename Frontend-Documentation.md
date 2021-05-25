@@ -5,8 +5,8 @@ The front-end is a working VSCode Extension that makes use of VSCode's Autocompl
 Currently, whenever the user types in a Python file, the extension submits a POST request containing the entire file contents along with cursor position. It expects to receive a response that it will then provide as an autocomplete suggestion.
 
 ### Features
-Multiple autocomplete suggestions based on your coding habits
-Optional automatic upload of workspace files to backend ML algorithms
+* Multiple autocomplete suggestions based on your coding habits
+* Optional automatic upload of workspace files to backend ML algorithms
 
 ### Extension Settings
 TODO

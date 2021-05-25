@@ -10,11 +10,26 @@ source venv/bin/activate
 
 (To create this virtual environment from requirements, follow the Backend Documentation instructions and become acquainted with the main backend codebase)
 
+**Once you are in the virtual environment, navigate to** `./backend/models/transformer` **to interact with the model.**
+
 ### Obtaining the Data
 
 ```
 cd models/transformer
 python data/get_datasets.py --download --preprocess
 ```
-
 This command will download and extract the relevant datasets.
+
+### Training the Model
+
+To train the model from scratch, ensure that you have the data downloaded, and then run
+
+```
+python run.py
+```
+
+The model frequently saves parameter checkpoints in `./ckpts/training_checkpoints`.  To resume training from one of these checkpoints, you can run
+
+```
+python run.py --resume-from [param file location]
+```

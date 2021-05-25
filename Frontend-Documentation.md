@@ -23,7 +23,7 @@ These should not have to be installed explicitly as they are described in `packa
 * querystring
 * follow-redirects
 
-### Build/Setup Instructions
+### Build/Setup Instructions (from this repository)
 1. Clone repository and open in terminal
 * You may also need to follow this [guide](https://code.visualstudio.com/api/get-started/your-first-extension) to create a blank extension, then link the generated folder to the git repository. *
 2. Install required packages
@@ -32,5 +32,9 @@ These should not have to be installed explicitly as they are described in `packa
 5. Click Run -> Start Debugging (F5)
 6. A new VSCode window should have opened. In it, open a Python file or create a new file and save as `.py`
 7. Start typing, autocomplete suggestions should be provided.
+
+### Setup Instructions (from VSIC file)
+1. Download our packaged extension (Place link here)
+2. Open the file and follow the instructions
 
 ### Known Issues

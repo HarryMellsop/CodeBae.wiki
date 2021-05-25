@@ -1,5 +1,5 @@
 ### Frontend
-The front-end is a working VSCode Extension that makes use of VSCode's Autocompletion API to provide a autocomplete suggestion from our backend server. 
+The front-end is a working VSCode Extension that makes use of VSCode's Autocompletion API to provide autocomplete suggestions from our backend server. 
 
 ### Current Status
 Currently, whenever the user types in a Python file, the extension submits a POST request containing the entire file contents along with cursor position. It expects to receive a response that it will then provide as an autocomplete suggestion.
@@ -11,6 +11,10 @@ These should not have to be installed explicitly as they are described in `packa
 
 * node-url
 * axios
+* punycode
+* url
+* querystring
+* follow-redirects
 
 ### Build/Setup Instructions
 1. Clone repository and open in terminal

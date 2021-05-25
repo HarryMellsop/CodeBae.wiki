@@ -8,10 +8,12 @@ This method is an ideal starting point because it allows us to test both general
 
 ### MLE Model
 
-This model trains on the files imputed to it by creating a dictionary that maps each pair of word bigrams to their count. Next it extracts the previous word based on the current cursor. Finally, it predicts the most likely next word by using maximum likelihood estimation, calculated by (bigram count + 1) / (previous word count + vocab count). This model uses Laplace smoothing and returns the top 3 next words based on which had the highest probability. 
+The next model was our MLE implementation. This model splits each file into individual words, which are used to populate a dictionary data structure. The dictionary maps a tuple of word bigrams to the number of times they appear in the training files. A word bigram is simply a pair of words that appear next to each other in the text. In addition, the model will keep track of each individual word count and the total number of unique words which will be used later on for the maximum likelihood estimation.
+
+After training, the model is ready to predict the next word, given a previous word. It uses the location of the cursor in the document to extract the previous word. Finally, once the model is given the previous word, it predicts the most likely next word by using maximum likelihood estimation (MLE). This is calculated by the following equation which utilizes Laplace smoothing: (bigram count + 1) / (previous word count + vocab count). Each of these counts were generated during the training process and stored in their respective data structures. Laplace smoothing makes sure that there is not an error the a count is equal to 0. Using this equation the model returns the top 3 next words with the highest probability by looping over all possible words. 
 
 ### Combination Model
 
-This model combines the Trie and MLE models into one. It first trains on mass files to populate the Trie and MLE data structures. When utilized, this model will predict an autocompletion using the Trie model and whenever a space is entered, signaling a word is finished, it switches to the MLE model which will predict the next word.
+This model combines the strengths of the Trie and MLE models into one. It first trains on the input files to populate the Trie and MLE data structures that were mentioned in their implementations. When utilized, this model will suggest an autocompletion using the Trie model while the user is typing a word. Then, whenever a space is entered, signaling a word is finished, the model switches to the MLE implementation. It extracts the previous word the user typed, which will be used to predict the next word. As soon as the user begins to type letters again, it will switch back to Trie to provide autocompletions. This process of switching back and forth occurs while the user types code.  
 
 ### Transformer Model

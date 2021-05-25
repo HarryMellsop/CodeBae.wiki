@@ -4,6 +4,12 @@ The front-end is a working VSCode Extension that makes use of VSCode's Autocompl
 ### Current Status
 Currently, whenever the user types in a Python file, the extension submits a POST request containing the entire file contents along with cursor position. It expects to receive a response that it will then provide as an autocomplete suggestion.
 
+### Features
+TODO
+
+### Extension Settings
+TODO
+
 ### Required Packages
 * TypeScript `npm install -g typescript`
 
@@ -25,3 +31,5 @@ These should not have to be installed explicitly as they are described in `packa
 5. Click Run -> Start Debugging (F5)
 6. A new VSCode window should have opened. In it, open a Python file or create a new file and save as `.py`
 7. Start typing, autocomplete suggestions should be provided.
+
+### Known Issues

@@ -9,7 +9,8 @@ Currently, whenever the user types in a Python file, the extension submits a POS
 * Optional automatic upload of workspace files to backend ML algorithms
 
 ### Extension Settings
-TODO
+* API key authentication
+* Toggle for automatic mass upload
 
 ### Required Packages
 * TypeScript `npm install -g typescript`

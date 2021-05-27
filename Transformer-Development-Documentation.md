@@ -33,3 +33,9 @@ The model frequently saves parameter checkpoints in `./ckpts/training_checkpoint
 ```
 python run.py --resume-from [param file location]
 ```
+
+Final trained parameters will be saved in `./ckpts/training_checkpoints` along with the checkpoints each epoch.  You can then deploy these parameters as follows:
+
+### Deploying Trained Parameters
+
+Once you have the trained parameters, you can simply replace `./backend/models/transformer_params.pt` with your newly trained parameter file.  The TransformerModel subclass of BaseModel will dynamically lift the model architecture out of this file and should be agnostic to model architecture.

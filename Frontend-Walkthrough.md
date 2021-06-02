@@ -10,7 +10,7 @@ Alternatively, you can use the Run and Debug panel in the left navbar -> Run Ext
 ![](https://user-images.githubusercontent.com/34728277/119740942-a07ea600-be39-11eb-94d7-d520e3d034a2.png)
 6. A new VSCode window should have opened to the CodeBae Landing Page. See the **Landing Page** section for more information. In the VSCode extension window, open a workspace with python files or create one (.py).
 7. Simply begin typing to see CodeBae's autocomplete suggestions! Once authenticated with the backend, you will begin receiving autocomplete suggestions on any python files that you open in your workspace.
-![](https://user-images.githubusercontent.com/34728277/119449456-892fa380-bce7-11eb-83a6-376d131da73f.png)
+![](https://user-images.githubusercontent.com/34728277/120420431-2f4b6100-c319-11eb-8f24-8dc06861b8c0.png)
 
 ### Alternative Installation (from VSIC file - in progress)
 1. Download our packaged extension (Place link here)

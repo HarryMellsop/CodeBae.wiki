@@ -12,7 +12,7 @@ Welcome to the CodeBae wiki!
 
 4. **Endpoint Documentation**: Breakdown of the various backend endpoints, as well as formatting requirements for requests to the various endpoints. 
 
-5. **Credentials Documentation**: Credentials for connecting to team AWS account for deploying EC2 and DynamoDB changes.
+5. ~~**Credentials Documentation**: Credentials for connecting to team AWS account for deploying EC2 and DynamoDB changes.~~
 
 6. **Model Documentation**: Summarization of the various modeling approaches, pros and cons, and future modeling intentions.
 
